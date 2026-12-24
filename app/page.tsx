@@ -29,7 +29,7 @@ export default function Home() {
   const [tool, setTool] = useState<'pen' | 'eraser'>('pen');
   const [subscription, setSubscription] = useState<PushSubscription | null>(null);
   const [tasksLoaded, setTasksLoaded] = useState(false);
-  const [now, setNow] = useState(Date.now());
+ const [now, setNow] = useState(0);
   const notifiedRef = useRef<Set<string>>(new Set());
 
   useEffect(() => {
