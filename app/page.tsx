@@ -33,6 +33,7 @@ export default function Home() {
   const notifiedRef = useRef<Set<string>>(new Set());
 
   useEffect(() => {
+    setNow(Date.now());
     const saved = localStorage.getItem('tasks');
     if (saved) setTasks(JSON.parse(saved));
     setTasksLoaded(true);
